@@ -1,0 +1,7 @@
+prompt git push
+prompt ./scripts/edge_backup.sh
+prompt ./scripts/edge_deploy.sh
+forbidden git restore
+forbidden git checkout --
+forbidden supabase functions deploy
+
